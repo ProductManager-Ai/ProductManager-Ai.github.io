@@ -1,0 +1,528 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+<meta name="color-scheme" content="light dark"/>
+<meta name="description" content="Devansh Patel — Healthcare Operations & Program Manager, Product Owner, PMP, Lean Six Sigma. Houston, TX. Available January 2027."/>
+<link rel="icon" href="data:,"/>
+<title>Devansh Patel — Healthcare Operations & Program Manager</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f4f6f8; --surface:#ffffff; --surface2:#eaf0f4; --ink:#12212e; --muted:#526675;
+  --line:#d5dfe6; --navy:#0e2a3d; --teal:#0b7a6e; --teal-soft:#e0f2ef; --amber:#b7791f; --amber-soft:#fdf0d8;
+  --hero-bg:#0e2a3d; --hero-ink:#f2f7fa; --hero-muted:#b9cdd9; --shadow:0 10px 30px rgba(14,42,61,.10);
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0c141b;--surface:#131f29;--surface2:#1a2a37;--ink:#e8f0f5;--muted:#a7bccb;--line:#2a3d4c;--navy:#d7e7f1;--teal:#3ec9b6;--teal-soft:#12332f;--amber:#e0a83e;--amber-soft:#352a12;--hero-bg:#081a28;--shadow:0 10px 30px rgba(0,0,0,.35)}
+}
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Libre Franklin",system-ui,sans-serif;line-height:1.6;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+a{color:var(--teal)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;line-height:1.12;margin:0}
+h2{font-size:clamp(1.9rem,4vw,2.6rem);letter-spacing:-.01em}
+.section{padding:64px 0}
+.lede{color:var(--muted);max-width:68ch;font-size:1.05rem}
+.eyebrow{font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);margin:0 0 10px}
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-in{display:flex;align-items:center;gap:8px;min-height:60px;flex-wrap:wrap;padding-top:6px;padding-bottom:6px}
+.brand{font-weight:800;margin-right:auto;font-size:1rem;color:var(--ink);text-decoration:none;padding:8px 4px}
+.nav-in a.link{color:var(--muted);text-decoration:none;font-weight:600;font-size:.92rem;padding:10px 10px;border-radius:8px;min-height:40px;display:inline-flex;align-items:center}
+.nav-in a.link:hover{color:var(--ink);background:var(--surface2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:11px 20px;border-radius:10px;font-weight:700;font-size:.96rem;text-decoration:none;border:1px solid transparent;cursor:pointer;font-family:inherit}
+.btn-primary{background:var(--teal);color:#fff}
+@media(prefers-color-scheme:dark){.btn-primary{color:#06231f}}
+.btn-ghost{background:transparent;color:var(--hero-ink);border-color:#4a6a7f}
+.btn-outline{background:var(--surface);color:var(--ink);border-color:var(--line)}
+/* hero */
+.hero{background:var(--hero-bg);color:var(--hero-ink);padding:72px 0 0;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:44px;align-items:start}
+.hero h1{font-size:clamp(2.6rem,6.5vw,4.4rem);letter-spacing:-.02em}
+.hero .role{font-size:clamp(1.05rem,2.4vw,1.35rem);color:#7fd8c9;font-weight:700;margin:16px 0 0;line-height:1.4}
+.hero p.sub{color:var(--hero-muted);max-width:60ch;font-size:1.05rem}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0}
+.pill{border:1px solid #35566d;color:var(--hero-ink);border-radius:999px;padding:7px 13px;font-size:.86rem;font-weight:600}
+.pill strong{color:#7fd8c9}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 56px}
+.hero-card{background:#122f45;border:1px solid #24455e;border-radius:16px;padding:24px}
+.hero-card h3{font-family:"Libre Franklin",sans-serif;font-size:.8rem;letter-spacing:.13em;text-transform:uppercase;color:#7fd8c9;margin-bottom:14px}
+.hero-card dl{margin:0;display:grid;gap:14px}
+.hero-card dt{font-size:.8rem;color:var(--hero-muted);font-weight:700;text-transform:uppercase;letter-spacing:.08em}
+.hero-card dd{margin:2px 0 0;font-weight:600}
+/* metrics */
+.metrics{background:var(--surface);border-bottom:1px solid var(--line)}
+.metrics-grid{display:grid;grid-template-columns:repeat(4,1fr)}
+.metric{padding:28px 22px;border-left:1px solid var(--line)}
+.metric:first-child{border-left:none}
+.metric .num{font-family:"Source Serif 4",serif;font-size:2.2rem;font-weight:700;color:var(--navy);line-height:1}
+.metric .lab{color:var(--muted);font-size:.9rem;margin-top:8px;line-height:1.45}
+/* about */
+.about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:44px;align-items:start}
+.strengths{display:grid;gap:12px}
+.strength{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px;box-shadow:var(--shadow)}
+.strength h3{font-family:"Libre Franklin",sans-serif;font-size:1rem;margin-bottom:4px}
+.strength p{margin:0;color:var(--muted);font-size:.95rem}
+/* timeline */
+.timeline{margin-top:36px;border-top:1px solid var(--line)}
+.job{display:grid;grid-template-columns:210px 1fr;gap:28px;padding:30px 0;border-bottom:1px solid var(--line)}
+.job .when{color:var(--muted);font-weight:700;font-size:.92rem}
+.job .where{color:var(--teal);font-weight:800}
+.job h3{font-size:1.45rem;margin-bottom:6px}
+.job ul{margin:12px 0 0;padding-left:20px;color:var(--muted)}
+.job li{margin:6px 0}
+.job li strong{color:var(--ink)}
+/* cases */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 22px}
+.chip{min-height:42px;padding:9px 16px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--muted);font-weight:700;font-family:inherit;cursor:pointer;font-size:.92rem}
+.chip[aria-pressed="true"]{background:var(--navy);color:var(--bg);border-color:var(--navy)}
+.cases{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.case{min-width:0;overflow-wrap:break-word;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:26px;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.case .tag{font-size:.78rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--teal)}
+.case h3{font-size:1.4rem;margin:8px 0 10px}
+.case p{color:var(--muted);margin:0 0 16px;font-size:.97rem}
+.case-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:auto}
+.case-metrics div{background:var(--surface2);border-radius:10px;padding:12px 10px;text-align:center}
+.case-metrics .n{font-weight:800;font-size:1.05rem;color:var(--navy);line-height:1.2}
+.case-metrics .l{font-size:.74rem;color:var(--muted);line-height:1.35;margin-top:3px}
+.case details{margin-top:16px;border-top:1px solid var(--line);padding-top:6px}
+.case summary{min-height:40px;display:flex;align-items:center;cursor:pointer;font-weight:700;color:var(--teal);font-size:.94rem}
+.case details ul{margin:8px 0 4px;padding-left:20px;color:var(--muted);font-size:.94rem}
+.case .tools{color:var(--muted);font-size:.88rem;margin:10px 0 4px}
+.case .tools strong{color:var(--ink)}
+.case[hidden]{display:none}
+/* bars */
+.bars{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:26px;margin-top:22px;box-shadow:var(--shadow)}
+.bars h3{font-size:1.25rem;margin-bottom:6px}
+.bars p{color:var(--muted);margin:0 0 18px;font-size:.94rem}
+.bar-row{display:grid;grid-template-columns:220px 1fr 64px;gap:14px;align-items:center;margin:12px 0;font-size:.92rem}
+.bar-track{background:var(--surface2);border-radius:999px;height:14px;overflow:hidden}
+.bar-fill{height:100%;background:var(--teal);border-radius:999px}
+.bar-fill.amber{background:var(--amber)}
+.bar-val{font-weight:800;text-align:right}
+/* skills */
+.skill-groups{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:32px}
+.skill-group{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:24px}
+.skill-group h3{font-family:"Libre Franklin",sans-serif;font-size:1rem;margin-bottom:14px}
+.tags{display:flex;flex-wrap:wrap;gap:7px}
+.tags span{background:var(--teal-soft);color:var(--ink);border-radius:999px;padding:6px 11px;font-size:.85rem;font-weight:600}
+/* creds */
+.creds{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:32px}
+.cred-card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:26px}
+.cred-card h3{font-family:"Libre Franklin",sans-serif;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);margin-bottom:16px}
+.cred{padding:13px 0;border-top:1px solid var(--line)}
+.cred:first-of-type{border-top:none;padding-top:0}
+.cred strong{display:block}
+.cred span{color:var(--muted);font-size:.92rem}
+/* roles + contact */
+.roles{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.roles span{border:1.5px solid var(--teal);color:var(--ink);border-radius:999px;padding:10px 17px;font-weight:700;background:var(--surface)}
+.contact{background:var(--hero-bg);color:var(--hero-ink);padding:72px 0}
+.contact h2{color:var(--hero-ink)}
+.contact .lede{color:var(--hero-muted)}
+.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
+.contact-card{background:#122f45;border:1px solid #24455e;border-radius:16px;padding:24px;text-decoration:none;color:var(--hero-ink);display:block;min-height:44px}
+.contact-card .k{font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#7fd8c9}
+.contact-card .v{font-weight:700;margin-top:8px;word-break:break-word}
+.contact-card .go{color:var(--hero-muted);font-size:.9rem;margin-top:6px}
+.copy-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:24px}
+#copyMsg{color:#7fd8c9;font-weight:600;font-size:.94rem}
+footer{padding:28px 0 44px;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
+@media(max-width:860px){
+  .hero-grid,.about-grid,.creds{grid-template-columns:1fr}
+  .metrics-grid{grid-template-columns:1fr 1fr}
+  .metric{border-top:1px solid var(--line)} .metric:nth-child(-n+2){border-top:none} .metric:nth-child(odd){border-left:none}
+  .cases,.skill-groups,.contact-grid{grid-template-columns:1fr}
+  .job{grid-template-columns:1fr;gap:8px}
+  .bar-row{grid-template-columns:1fr 56px} .bar-row .bar-lab{grid-column:1/-1}
+  .section{padding:48px 0} .hero{padding-top:48px}
+  .nav-in a.link{padding:10px 7px;font-size:.88rem}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav aria-label="Portfolio sections"><div class="wrap nav-in">
+  <a class="brand" href="#top">Devansh Patel</a>
+  <a class="link" href="#experience">Experience</a>
+  <a class="link" href="#projects">Projects</a>
+  <a class="link" href="#skills">Skills</a>
+  <a class="link" href="#credentials">Credentials</a>
+  <a class="link" href="#contact">Contact</a>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+  <div class="hero-grid">
+    <div>
+      <p class="eyebrow" style="color:#7fd8c9">Houston, TX · Open to remote, hybrid &amp; relocation</p>
+      <h1>Devansh Patel</h1>
+      <p class="role">Healthcare Operations &amp; Program Manager | Product Owner | PMP, Lean Six Sigma</p>
+      <p class="sub">I run payer platforms and programs that measurably cut manual work, speed up claims and member workflows, and land on time — most recently at CVS Health and Elevance Health, with delivery roots at NVIDIA and S&amp;P Global.</p>
+      <div class="pills">
+        <span class="pill"><strong>Available</strong> January 2027</span>
+        <span class="pill">GC EAD · Authorized to work in the US</span>
+        <span class="pill">No sponsorship required</span>
+      </div>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#projects">See project results</a>
+        <a class="btn btn-ghost" href="mailto:devansh@careerwebmail.com">Email me</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/devanshpatel18" target="_blank" rel="noopener">LinkedIn ↗</a>
+      </div>
+    </div>
+    <aside class="hero-card" aria-label="At a glance">
+      <h3>At a glance</h3>
+      <dl>
+        <div><dt>Current role</dt><dd>Senior Product Owner / Manager, CVS Health</dd></div>
+        <div><dt>Platform reach</dt><dd>2M+ users · 12+ releases a year</dd></div>
+        <div><dt>Certifications</dt><dd>PMP · Certified ScrumMaster · Lean Six Sigma Green Belt</dd></div>
+        <div><dt>Education</dt><dd>MBA · MS Project Management · Bachelor's in IT</dd></div>
+        <div><dt>Target roles</dt><dd>Healthcare operations leadership, program/project management, process improvement, Product Owner / Product Manager</dd></div>
+      </dl>
+    </aside>
+  </div>
+</div></header>
+
+<section class="metrics" aria-label="Impact metrics"><div class="wrap"><div class="metrics-grid">
+  <div class="metric"><div class="num">2M+</div><div class="lab">users on the CVS Health payer platform I own</div></div>
+  <div class="metric"><div class="num">~4,000</div><div class="lab">manual hours saved per year through GenAI automation</div></div>
+  <div class="metric"><div class="num">−30%</div><div class="lab">manual processing time, at 95% reviewer-validated accuracy</div></div>
+  <div class="metric"><div class="num">90%</div><div class="lab">sprint predictability, up from 70% across 3 Scrum teams</div></div>
+</div></div></section>
+
+<section class="section"><div class="wrap"><div class="about-grid">
+  <div>
+    <p class="eyebrow">About</p>
+    <h2>Operations discipline, product ownership, measurable outcomes</h2>
+    <p class="lede">My work sits where healthcare operations meets product delivery: owning backlogs and roadmaps for payer platforms, mapping and fixing the workflows behind claims and member servicing, and governing delivery so releases land predictably.</p>
+    <p class="lede">At CVS Health I identified and prioritized six GenAI and workflow-automation use cases and took two to production — cutting manual processing time 30% and saving roughly 4,000 hours a year, with zero compliance escalations. Before that, at Elevance Health, I shipped 20+ features that reduced claims-handling time 15%. Earlier program roles at NVIDIA and S&amp;P Global built the governance foundation: RAID discipline, KPI dashboards, and stakeholder reporting across complex, multi-team initiatives.</p>
+    <p class="lede">I'm looking for my next role starting January 2027 — healthcare operations leadership, program/project management, process improvement, or Product Owner/Product Manager — in Houston, remote, hybrid, or relocation. Salary is open to discussion.</p>
+  </div>
+  <div class="strengths">
+    <div class="strength"><h3>GenAI workflow automation</h3><p>Use-case identification and prioritization through production launch, with accuracy validation and compliance guardrails.</p></div>
+    <div class="strength"><h3>Payer operations depth</h3><p>Claims and member workflows, process-gap analysis, and support-call reduction grounded in day-to-day operations.</p></div>
+    <div class="strength"><h3>Delivery governance</h3><p>RAID logs, KPI dashboards in Power BI and SQL, and sprint predictability lifted from 70% to 90%.</p></div>
+    <div class="strength"><h3>Adoption &amp; change</h3><p>Onboarded 300+ users to new workflows, reaching 85% adoption within 90 days.</p></div>
+  </div>
+</div></div></section>
+
+<section class="section" id="experience" style="padding-top:8px"><div class="wrap">
+  <p class="eyebrow">Experience</p>
+  <h2>Where I've delivered</h2>
+  <div class="timeline">
+    <article class="job">
+      <div><div class="when">Oct 2023 — Present</div><div class="where">CVS Health</div></div>
+      <div><h3>Senior Product Owner / Manager</h3>
+        <ul>
+          <li>Own a healthcare payer platform serving <strong>2M+ users</strong>, shipping <strong>12+ releases a year</strong> with task completion up <strong>18%</strong>.</li>
+          <li>Identified and prioritized <strong>6 GenAI / workflow-automation use cases</strong>; launched <strong>2 to production</strong>, cutting manual processing time <strong>30%</strong> and saving <strong>~4,000 hours/year</strong> at <strong>95% reviewer-validated accuracy</strong> with zero compliance escalations.</li>
+          <li>Led adoption and change for <strong>300+ users</strong>, reaching <strong>85% adoption in 90 days</strong>.</li>
+          <li>Led <strong>3 Scrum teams (~15 engineers, data, and QA)</strong>; raised sprint predictability from <strong>70% to 90%</strong>.</li>
+          <li>Built Power BI / SQL dashboards that helped cut cycle time <strong>22%</strong>.</li>
+        </ul></div>
+    </article>
+    <article class="job">
+      <div><div class="when">Jul 2022 — Sep 2023</div><div class="where">Elevance Health</div></div>
+      <div><h3>Product Owner</h3>
+        <ul>
+          <li>Managed a <strong>150+ item backlog</strong>; shipped <strong>20+ features</strong> reducing claims-handling time <strong>15%</strong>.</li>
+          <li>Found <strong>8 process gaps</strong> whose fixes cut support calls <strong>10%</strong>.</li>
+          <li>Authored <strong>200+ user stories</strong>; post-release defects fell <strong>25%</strong>.</li>
+          <li>Ran UAT across <strong>4 teams</strong> for <strong>10 on-time releases</strong> at <strong>98% first-pass</strong> acceptance.</li>
+        </ul></div>
+    </article>
+    <article class="job">
+      <div><div class="when">May 2021 — Jun 2022</div><div class="where">NVIDIA</div></div>
+      <div><h3>Project Management Analyst</h3>
+        <ul>
+          <li>Coordinated <strong>6 concurrent initiatives</strong> with a combined budget of <strong>~$1.5M</strong>, hitting <strong>92% on-time milestones</strong>.</li>
+          <li>Maintained RAID logs and status reporting for <strong>20+ stakeholders</strong>; resolved <strong>40+ blockers</strong>.</li>
+          <li>Applied Lean Six Sigma process mapping to delivery workflows.</li>
+        </ul></div>
+    </article>
+    <article class="job">
+      <div><div class="when">Aug 2018 — Jul 2019</div><div class="where">S&amp;P Global · India</div></div>
+      <div><h3>IT Project Analyst</h3>
+        <ul><li>IT project analysis supporting delivery teams — the foundation for a career spanning program management and product ownership.</li></ul></div>
+    </article>
+  </div>
+</div></section>
+
+<section class="section" id="projects" style="background:var(--surface2);border-block:1px solid var(--line)"><div class="wrap">
+  <p class="eyebrow">Project case studies</p>
+  <h2>Selected work, with the numbers</h2>
+  <p class="lede">Ten programs drawn from my roles at CVS Health, Elevance Health, and NVIDIA — from an enterprise telephony migration and an agent AI copilot to a 0-to-1 MinuteClinic scheduling build. Filter by employer, and expand any case for how the work was done.</p>
+  <div class="filters" role="group" aria-label="Filter case studies by employer">
+    <button class="chip" data-filter="all" aria-pressed="true">All projects (10)</button>
+    <button class="chip" data-filter="cvs" aria-pressed="false">CVS Health (4)</button>
+    <button class="chip" data-filter="elevance" aria-pressed="false">Elevance Health (4)</button>
+    <button class="chip" data-filter="nvidia" aria-pressed="false">NVIDIA (1)</button>
+    <button class="chip" data-filter="cross" aria-pressed="false">Cross-team delivery (1)</button>
+  </div>
+  <div class="cases" id="cases">
+    <article class="case" data-cat="cvs">
+      <span class="tag">CVS Health · Product Manager · 7 months</span>
+      <h3>Agent AI Copilot for Member Services</h3>
+      <p>Member services agents spent more time on documentation than on members: average handle time sat at 9:40, with 4:10 of that being after-call work — manual notes, policy lookups across four systems, and hand-drafted follow-up letters. I scoped three narrow, high-volume tasks instead of "AI for everything": live call summarization into structured notes, retrieval-based policy answers grounded in current benefit documentation, and draft letters for agent edit.</p>
+      <div class="case-metrics">
+        <div><div class="n">−41%</div><div class="l">after-call work (4:10 → 2:27)</div></div>
+        <div><div class="n">−18%</div><div class="l">average handle time</div></div>
+        <div><div class="n">86%</div><div class="l">CSAT, up 8 points</div></div>
+      </div>
+      <details><summary>How it was done</summary><ul>
+        <li>Wrote the evaluation harness first — 500 historical calls scored for summary accuracy and policy-answer correctness — so quality was measurable before scale; accuracy held above 94% post-launch.</li>
+        <li>Ran a 40-agent pilot with a thumbs-down feedback loop feeding corrections back into the retrieval index, reaching 87% voluntary adoption within six weeks.</li>
+        <li>Set the human-in-the-loop rule that no letter sends unedited; partnered with compliance on PHI handling and L&amp;D on a 20-minute embedded training module.</li>
+        <li>First-contact resolution rose 9 points, with roughly $2.4M in annualized cost avoidance across the pilot population.</li>
+      </ul><p class="tools"><strong>Tools &amp; methods:</strong> LLM summarization &amp; RAG retrieval, Amazon Bedrock, Salesforce Service Cloud, Python eval scripts, A/B pilot design, Jira, DACI, human-in-the-loop review gates.</p></details>
+    </article>
+
+    <article class="case" data-cat="cvs">
+      <span class="tag">CVS Health · Product Manager · 6 months, 0-to-1</span>
+      <h3>MinuteClinic Digital Self-Scheduling &amp; Mobile Check-In</h3>
+      <p>MinuteClinic visits were booked by phone or walk-in only. Patients couldn't see availability or wait times before committing, roughly 60% of booking calls were purely informational, lobby check-in ran on paper clipboards staff re-keyed into the EHR, and no-shows ran at 23%. As sole PM on a 0-to-1 build, I ran discovery across 9 clinics — including 4 ride-alongs — plus 30 patient interviews, and found wait-time opacity, not price or distance, drove abandonment.</p>
+      <div class="case-metrics">
+        <div><div class="n">23%→11%</div><div class="l">no-show rate</div></div>
+        <div><div class="n">−44%</div><div class="l">informational call volume</div></div>
+        <div><div class="n">400</div><div class="l">clinics scaled to</div></div>
+      </div>
+      <details><summary>How it was done</summary><ul>
+        <li>Scoped an MVP of real-time slot visibility, self-scheduling with insurance capture, and mobile check-in with digital intake; wrote acceptance criteria for the clinic-side queue view after three rounds of front-desk prototyping.</li>
+        <li>Killed a proposed wait-time badge on the store locator — testing showed it raised anxiety without reducing abandonment — in favor of surfacing availability after a service is selected.</li>
+        <li>Digital check-in eliminated paper intake, saving an estimated 1,400 staff hours a year across the pilot footprint; scaled to 400 clinics over the following two quarters.</li>
+      </ul><p class="tools"><strong>Tools &amp; methods:</strong> Figma, Maze, Jira, EHR scheduling API integration, SMS confirmation flow, clinic-level A/B pilot across 40 stores, RICE prioritization, bilingual usability testing.</p></details>
+    </article>
+
+    <article class="case" data-cat="elevance">
+      <span class="tag">Elevance Health · Product Owner · 11 months</span>
+      <h3>Contact Center Telephony Migration</h3>
+      <p>Two inherited voice platforms — Avaya and Genesys — ran the contact center estate: end-of-life contracts, brittle IVR trees, no cloud analytics, and a licensing model that punished growth. I owned the product backlog for the migration to Amazon Connect, building the number-inventory and disposition map for ~180,000 DIDs and sequencing the cutover into 14 waves by risk and call volume.</p>
+      <div class="case-metrics">
+        <div><div class="n">~180,000</div><div class="l">numbers (DIDs) migrated</div></div>
+        <div><div class="n">~10,000</div><div class="l">employees moved</div></div>
+        <div><div class="n">Zero</div><div class="l">unplanned downtime</div></div>
+      </div>
+      <details><summary>How it was done</summary><ul>
+        <li>Ran dependency grooming with telephony engineering, network, WFM, and compliance; rebuilt 60+ IVRs into decision-tree flows with business owners and defined call-flow acceptance criteria.</li>
+        <li>Led UAT with 40 pilot agents before each wave and drove the training and readiness plan for ~10,000 employees, including floor-walkers and a two-week hypercare period per wave.</li>
+        <li>Cloud routing and real-time analytics let sales leadership tune queue design weekly; agents hit their sales criteria, contributing to a 15% profit increase, while dual-platform licensing was retired and per-contact telephony cost fell.</li>
+      </ul><p class="tools"><strong>Tools &amp; methods:</strong> Amazon Connect, Jira, Confluence, Lucidchart, Calabrio WFM, Agile (two-week sprints), risk-tiered release plan, RACI, UAT scripts, cutover runbooks.</p></details>
+    </article>
+
+    <article class="case" data-cat="elevance">
+      <span class="tag">Elevance Health · Product Owner · 9 months</span>
+      <h3>Digital ID Card &amp; Benefits Verification</h3>
+      <p>Members called the service line for two things above all — "send me my card" and "what does my plan cover" — and roughly 3 in 10 calls were resolvable without a human. The app's card feature was a static PDF that broke on older Android devices, and benefits answers lived in a dense plan document. I owned the backlog for a native digital ID card with offline caching and wallet pass support in the Sydney Health app, plus a guided benefits flow in plain plan language.</p>
+      <div class="case-metrics">
+        <div><div class="n">22%</div><div class="l">call deflection on target intents</div></div>
+        <div><div class="n">34%→61%</div><div class="l">digital card adoption</div></div>
+        <div><div class="n">3.1→4.4</div><div class="l">app store rating</div></div>
+      </div>
+      <details><summary>How it was done</summary><ul>
+        <li>Wrote WCAG 2.1 AA accessibility acceptance criteria into every story and ran 6 rounds of moderated usability testing with members over 65 and Spanish-speaking members — killing two designs that failed testing.</li>
+        <li>Coordinated with provider data and claims teams on data-freshness SLAs and with service operations on the call-deflection measurement plan.</li>
+        <li>Launched with zero Sev-1 accessibility defects; deflection hit 22% within one quarter.</li>
+      </ul><p class="tools"><strong>Tools &amp; methods:</strong> Jira, Figma, Maze usability testing, Firebase, wallet pass APIs, accessibility audits, dual-track discovery, intent-level call tagging.</p></details>
+    </article>
+
+    <article class="case" data-cat="elevance">
+      <span class="tag">Elevance Health · Product Manager · 90 days</span>
+      <h3>Pharmacy Rx Prior-Authorization Prototype</h3>
+      <p>Pharmacy prior-authorization intake was manual and slow — fax-and-portal requests triaged by hand, high rework, and a 6–9 day turnaround that frustrated members and drove abandonment. I ran discovery with 22 pharmacists, technicians, and provider-office staff, and wrote the problem statement and outcome targets before any build began.</p>
+      <div class="case-metrics">
+        <div><div class="n">90 days</div><div class="l">to working prototype</div></div>
+        <div><div class="n">15</div><div class="l">functioning features demoed</div></div>
+        <div><div class="n">−40%</div><div class="l">turnaround target in business case</div></div>
+      </div>
+      <details><summary>How it was done</summary><ul>
+        <li>Converted discovery findings into a requirements pack, project plan, and 140 groomed Jira stories with acceptance criteria, splitting the 15-feature scope into a demo-able vertical slice covering intake, clinical criteria surfacing, and status transparency.</li>
+        <li>Chaired tri-weekly steering with clinical, legal, and architecture; ran the executive demo to 80 leaders and captured the decision log for the build-phase funding ask.</li>
+        <li>Secured phase-two funding and a named delivery team, with the 40% turnaround-reduction target carried into the build business case.</li>
+      </ul><p class="tools"><strong>Tools &amp; methods:</strong> Jira, Confluence, Miro, Figma, BPMN process maps, stakeholder interviews, RICE prioritization, agile delivery, demo scripting.</p></details>
+    </article>
+
+    <article class="case" data-cat="cvs">
+      <span class="tag">CVS Health · GenAI automation</span>
+      <h3>GenAI Workflow Automation for Payer Operations</h3>
+      <p>Manual processing was eating thousands of hours in payer operations. I identified and prioritized six GenAI and workflow-automation use cases, then took the two highest-value ones into production — with reviewer validation built in so accuracy and compliance held up under scrutiny.</p>
+      <div class="case-metrics">
+        <div><div class="n">−30%</div><div class="l">manual processing time</div></div>
+        <div><div class="n">~4,000</div><div class="l">hours saved per year</div></div>
+        <div><div class="n">95%</div><div class="l">reviewer-validated accuracy</div></div>
+      </div>
+      <details><summary>How it was done</summary><ul>
+        <li>Screened and prioritized 6 candidate use cases by effort saved and operational risk.</li>
+        <li>Launched 2 use cases to production with human review validating output quality.</li>
+        <li>Held 95% reviewer-validated accuracy with zero compliance escalations.</li>
+      </ul></details>
+    </article>
+
+    <article class="case" data-cat="cvs">
+      <span class="tag">CVS Health · Platform &amp; adoption</span>
+      <h3>Member Platform Release &amp; Adoption Program</h3>
+      <p>Owning a payer platform used by more than two million people means every release has to land — and be adopted. I ran a cadence of 12+ releases a year while leading the change program that brought 300+ internal users onto new workflows.</p>
+      <div class="case-metrics">
+        <div><div class="n">2M+</div><div class="l">platform users</div></div>
+        <div><div class="n">+18%</div><div class="l">task completion</div></div>
+        <div><div class="n">85%</div><div class="l">adoption in 90 days</div></div>
+      </div>
+      <details><summary>How it was done</summary><ul>
+        <li>Sustained 12+ releases per year on the member-facing payer platform.</li>
+        <li>Led adoption and change management for 300+ users.</li>
+        <li>Reached 85% adoption within 90 days while task completion rose 18%.</li>
+      </ul></details>
+    </article>
+
+    <article class="case" data-cat="elevance">
+      <span class="tag">Elevance Health · Claims operations</span>
+      <h3>Claims Workflow Improvement</h3>
+      <p>Claims handling was slower than it needed to be, and support calls showed where the process broke down. Working from a 150+ item backlog, I shipped 20+ features and closed eight process gaps that were generating avoidable contacts.</p>
+      <div class="case-metrics">
+        <div><div class="n">−15%</div><div class="l">claims-handling time</div></div>
+        <div><div class="n">−10%</div><div class="l">support calls</div></div>
+        <div><div class="n">−25%</div><div class="l">post-release defects</div></div>
+      </div>
+      <details><summary>How it was done</summary><ul>
+        <li>Prioritized a 150+ item backlog into 20+ shipped features.</li>
+        <li>Identified 8 process gaps; fixing them cut support calls 10%.</li>
+        <li>Wrote 200+ user stories and ran UAT across 4 teams — 10 on-time releases, 98% first-pass acceptance.</li>
+      </ul></details>
+    </article>
+
+    <article class="case" data-cat="cross">
+      <span class="tag">Cross-team delivery · Governance</span>
+      <h3>Delivery Governance &amp; KPI Dashboards</h3>
+      <p>Predictability is a management product. Across three Scrum teams I tightened RAID discipline and built Power BI / SQL dashboards that made cycle time and sprint health visible to everyone who needed to act on them.</p>
+      <div class="case-metrics">
+        <div><div class="n">70→90%</div><div class="l">sprint predictability</div></div>
+        <div><div class="n">−22%</div><div class="l">cycle time</div></div>
+        <div><div class="n">~15</div><div class="l">engineers, data &amp; QA led</div></div>
+      </div>
+      <details><summary>How it was done</summary><ul>
+        <li>Led 3 Scrum teams (~15 engineers, data, and QA) with consistent RAID governance.</li>
+        <li>Built Power BI and SQL dashboards for KPI and cycle-time tracking.</li>
+        <li>Sprint predictability rose from 70% to 90%; cycle time fell 22%.</li>
+      </ul></details>
+    </article>
+
+    <article class="case" data-cat="nvidia">
+      <span class="tag">NVIDIA · Program coordination</span>
+      <h3>Multi-Initiative Program Coordination</h3>
+      <p>Six concurrent initiatives, one combined budget, and more than twenty stakeholders who each needed a clear status picture. I kept RAID logs current, cleared blockers fast, and used Lean Six Sigma process mapping to keep delivery moving.</p>
+      <div class="case-metrics">
+        <div><div class="n">6</div><div class="l">concurrent initiatives</div></div>
+        <div><div class="n">~$1.5M</div><div class="l">combined budget</div></div>
+        <div><div class="n">92%</div><div class="l">on-time milestones</div></div>
+      </div>
+      <details><summary>How it was done</summary><ul>
+        <li>Maintained RAID logs and status reporting for 20+ stakeholders.</li>
+        <li>Resolved 40+ blockers across the six initiatives.</li>
+        <li>Applied Lean Six Sigma process mapping to delivery workflows.</li>
+      </ul></details>
+    </article>
+  </div>
+
+  <div class="bars" aria-label="Measured improvements">
+    <h3>Measured improvements at a glance</h3>
+    <p>Percentage changes delivered across the programs above.</p>
+    <div class="bar-row"><span class="bar-lab">Informational calls (MinuteClinic)</span><div class="bar-track"><div class="bar-fill" style="width:100%"></div></div><span class="bar-val">−44%</span></div>
+    <div class="bar-row"><span class="bar-lab">After-call work (Agent AI Copilot)</span><div class="bar-track"><div class="bar-fill" style="width:93%"></div></div><span class="bar-val">−41%</span></div>
+    <div class="bar-row"><span class="bar-lab">Manual processing time (CVS Health)</span><div class="bar-track"><div class="bar-fill" style="width:68%"></div></div><span class="bar-val">−30%</span></div>
+    <div class="bar-row"><span class="bar-lab">Post-release defects (Elevance Health)</span><div class="bar-track"><div class="bar-fill" style="width:57%"></div></div><span class="bar-val">−25%</span></div>
+    <div class="bar-row"><span class="bar-lab">Cycle time (KPI dashboards)</span><div class="bar-track"><div class="bar-fill" style="width:50%"></div></div><span class="bar-val">−22%</span></div>
+    <div class="bar-row"><span class="bar-lab">Call deflection (Digital ID Card)</span><div class="bar-track"><div class="bar-fill amber" style="width:50%"></div></div><span class="bar-val">22%</span></div>
+    <div class="bar-row"><span class="bar-lab">Average handle time (Agent AI Copilot)</span><div class="bar-track"><div class="bar-fill" style="width:41%"></div></div><span class="bar-val">−18%</span></div>
+    <div class="bar-row"><span class="bar-lab">Claims-handling time (Elevance Health)</span><div class="bar-track"><div class="bar-fill" style="width:34%"></div></div><span class="bar-val">−15%</span></div>
+  </div>
+</div></section>
+
+<section class="section" id="skills"><div class="wrap">
+  <p class="eyebrow">Skills</p>
+  <h2>What I bring to a team</h2>
+  <div class="skill-groups">
+    <div class="skill-group"><h3>Healthcare operations</h3><div class="tags">
+      <span>Healthcare payer operations</span><span>Claims workflows</span><span>Member workflows</span><span>Process improvement</span><span>Lean Six Sigma</span><span>Change management &amp; adoption</span>
+    </div></div>
+    <div class="skill-group"><h3>Program &amp; product delivery</h3><div class="tags">
+      <span>Program &amp; project management</span><span>Product ownership</span><span>Agile / SAFe</span><span>Scrum</span><span>Backlog &amp; roadmap</span><span>UAT</span><span>RAID / governance</span><span>Stakeholder management</span>
+    </div></div>
+    <div class="skill-group"><h3>Data &amp; tools</h3><div class="tags">
+      <span>GenAI workflow automation</span><span>SQL</span><span>Power BI</span><span>Excel</span><span>KPI tracking</span><span>A/B testing</span><span>Product analytics</span><span>Jira</span><span>Confluence</span><span>Azure DevOps</span>
+    </div></div>
+  </div>
+
+  <div class="creds" id="credentials">
+    <div class="cred-card"><h3>Certifications</h3>
+      <div class="cred"><strong>PMP</strong><span>Project Management Professional</span></div>
+      <div class="cred"><strong>Certified ScrumMaster (CSM)</strong><span>Agile delivery</span></div>
+      <div class="cred"><strong>Lean Six Sigma Green Belt</strong><span>Process improvement</span></div>
+    </div>
+    <div class="cred-card"><h3>Education</h3>
+      <div class="cred"><strong>MBA — Data Analytics / Business Management</strong><span>Quantic · 2024</span></div>
+      <div class="cred"><strong>MS — Project Management</strong><span>Northeastern University · 2021</span></div>
+      <div class="cred"><strong>Bachelor's — Information Technology</strong><span>Gujarat Technological University · 2019</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="section" style="padding-top:8px"><div class="wrap">
+  <p class="eyebrow">Target roles</p>
+  <h2>Roles I'm pursuing from January 2027</h2>
+  <p class="lede">Based in Houston, TX — open to remote, hybrid, or relocation. Authorized to work in the US on a GC EAD; no sponsorship required. Salary open to discussion.</p>
+  <div class="roles">
+    <span>Healthcare Operations Leadership</span>
+    <span>Program / Project Manager</span>
+    <span>Process Improvement Lead</span>
+    <span>Product Owner</span>
+    <span>Product Manager</span>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <p class="eyebrow" style="color:#7fd8c9">Contact</p>
+  <h2>Let's talk about your next program</h2>
+  <p class="lede">Available January 2027. The fastest way to reach me is email — I reply to every serious opportunity.</p>
+  <div class="contact-grid">
+    <a class="contact-card" href="mailto:devansh@careerwebmail.com"><div class="k">Email</div><div class="v">devansh@careerwebmail.com</div><div class="go">Send a message →</div></a>
+    <a class="contact-card" href="https://www.linkedin.com/in/devanshpatel18" target="_blank" rel="noopener"><div class="k">LinkedIn</div><div class="v">linkedin.com/in/devanshpatel18</div><div class="go">Connect ↗</div></a>
+    <a class="contact-card" href="https://wellfound.com/u/devansh-patel-39" target="_blank" rel="noopener"><div class="k">Wellfound</div><div class="v">wellfound.com/u/devansh-patel-39</div><div class="go">View profile ↗</div></a>
+  </div>
+  <div class="copy-row">
+    <button class="btn btn-primary" id="copyEmail" type="button">Copy email address</button>
+    <span id="copyMsg" role="status" aria-live="polite"></span>
+  </div>
+</div></section>
+
+<footer><div class="wrap">Devansh Patel · Houston, TX · Healthcare Operations &amp; Program Manager | Product Owner | PMP, Lean Six Sigma</div></footer>
+
+<script>
+(function(){
+  var chips=document.querySelectorAll('.chip'), cases=document.querySelectorAll('.case');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false')});
+      chip.setAttribute('aria-pressed','true');
+      var f=chip.getAttribute('data-filter');
+      cases.forEach(function(card){
+        card.hidden = !(f==='all' || card.getAttribute('data-cat')===f);
+      });
+    });
+  });
+  var btn=document.getElementById('copyEmail'), msg=document.getElementById('copyMsg');
+  btn.addEventListener('click',function(){
+    var email='devansh@careerwebmail.com';
+    function done(){msg.textContent='Copied: '+email;}
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(email).then(done,function(){msg.textContent=email;});
+    } else {
+      var ta=document.createElement('textarea');ta.value=email;document.body.appendChild(ta);
+      ta.select();try{document.execCommand('copy');done();}catch(e){msg.textContent=email;}
+      document.body.removeChild(ta);
+    }
+  });
+})();
+</script>
+</body>
+</html>
